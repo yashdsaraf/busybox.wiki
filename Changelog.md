@@ -1,3 +1,12 @@
+**Apr 19/2017**
+- Release self extract executable installers (No need to reboot in recovery anymore!)
+- Update busybox source to latest commit in [1_26_stable](https://git.busybox.net/busybox/log/?h=1_26_stable)
+- Patch all toolchains to work around bad address issue when a valid nameserver is not found
+- Use uClibc for all architectures (Reduces binary size)
+- Update all toolchains to gcc v6.3.0
+- Update ssl_helper bins to wolfSSL v3.10.2
+- Add functionality to read external config
+
 **Feb 12/2017**
 - Fix incorrect checking of magisk dirs in installer script
 
