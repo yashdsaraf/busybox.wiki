@@ -1,4 +1,7 @@
-**Apr 19/2017**
+**Apr 27/2017**
+- Use arm binaries on arm64 devices as a work around for the _segmentation fault_ issue
+
+**Apr 20/2017**
 - Release self extract executable installers (No need to reboot in recovery anymore!)
 - Update busybox source to latest commit in [1_26_stable](https://git.busybox.net/busybox/log/?h=1_26_stable)
 - Patch all toolchains to work around bad address issue when a valid nameserver is not found
