@@ -1,3 +1,6 @@
+**May 09/2017**
+- Fix busybox applets overwriting system binaries after OTA (BETA)
+
 **Apr 27/2017**
 - Use arm binaries on arm64 devices as a work around for the _segmentation fault_ issue
 
