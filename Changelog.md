@@ -1,3 +1,7 @@
+**Jul 09/2017**
+- Update busybox to v1.27.0
+- Update ssl_helper bins to wolfSSL v3.11.0
+
 **May 09/2017**
 - Fix busybox applets overwriting system binaries after OTA (BETA)
 
