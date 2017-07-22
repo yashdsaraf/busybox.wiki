@@ -1,3 +1,8 @@
+**Jul 22/2017**
+- Update busybox to v1.27.1
+- Add sourceforge as mirror
+- Apply probable fix for magisk compatibility
+
 **Jul 09/2017**
 - Update busybox to v1.27.0
 - Update ssl_helper bins to wolfSSL v3.11.0
