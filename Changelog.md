@@ -1,5 +1,9 @@
 ### Changelog for http://bit.ly/bbxyds
 
+**Jul 23/2017**
+- Flashable zips are now valid **Magisk** modules
+- Update cleaner code to clean busybox magisk module
+
 **Jul 22/2017**
 - Update busybox to v1.27.1
 - Add sourceforge as mirror
