@@ -1,5 +1,10 @@
 ### Changelog for http://bit.ly/bbxyds
 
+**Jul 31/2017**
+- Fix unicode char support
+- Fix umount errors in installers
+- Switch to [alternate signing method](https://forum.xda-developers.com/showpost.php?p=48199109&postcount=4374) (Fixes _unzip: flags 1 and 8 not supported_ error)
+
 **Jul 23/2017**
 - Flashable zips are now valid **Magisk** modules
 - Update cleaner code to clean busybox magisk module
