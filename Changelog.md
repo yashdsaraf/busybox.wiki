@@ -1,5 +1,12 @@
 ### Changelog for http://bit.ly/bbxyds
 
+**Sep 06/2017**
+- Update busybox to v1.27.2
+- **Magisk manager is no longer recommended as an installation medium**
+- Update installers and cleaners for SuperSU SBIN mode
+- Move magisk specifc code in an external script
+  (this way the installation remains uninterrupted even if there's an error in magisk scripts)
+
 **Jul 31/2017**
 - Fix unicode char support
 - Fix umount errors in installers
