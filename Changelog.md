@@ -1,5 +1,11 @@
 ### Changelog for http://bit.ly/bbxyds
 
+**Mar 07/2018**
+- Update busybox to v1.28.1
+
+**Jan 03/2018**
+- Update busybox to v1.28.0
+
 **Sep 06/2017**
 - Update busybox to v1.27.2
 - **Magisk manager is no longer recommended as an installation medium**
