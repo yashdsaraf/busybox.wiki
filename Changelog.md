@@ -1,5 +1,12 @@
 ### Changelog for http://bit.ly/bbxyds
 
+**Apr 09/2018**
+- Update busybox to v1.28.3
+- Make installers magisk v15.0+ compatible
+- Update WolfSSL to 3.14.0
+- Fix arm64 bins segmentation faults
+- Update arm and x86 toolchains (both 32 and 64 bit) to GCC v7
+
 **Mar 07/2018**
 - Update busybox to v1.28.1
 
