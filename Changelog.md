@@ -1,5 +1,9 @@
 ### Changelog for http://bit.ly/bbxyds
 
+**Jul 14/2018**
+- Update busybox to v1.29.0
+- Add possible fix for xbin error
+
 **Apr 09/2018**
 - Update busybox to v1.28.3
 - Make installers magisk v15.0+ compatible
